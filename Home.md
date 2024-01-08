@@ -4,8 +4,6 @@
 
 **[任务配置说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/任务配置说明)**  
 
-**[任务类型说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/任务类型说明)**  
-
 **[通知消息说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/通知消息说明)**  
 
 **[运行过程说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/运行过程说明)**  
