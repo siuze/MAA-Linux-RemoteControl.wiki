@@ -9,5 +9,3 @@
 **[运行过程说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/运行过程说明)**  
 
 **[常见问题与重要提醒](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/常见问题与重要提醒)**  
-
-**！！！请注意，现阶段MAA-LRC要想长期运行，还必须搭配一个守护进程脚本以实现自动重启，单独运行MAA-LRC的话会在完成更新，以及处理完所有队列后自动退出程序的。详细说明见[常见问题与重要提醒](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/常见问题与重要提醒)**
