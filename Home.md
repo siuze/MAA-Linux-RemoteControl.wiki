@@ -1,11 +1,23 @@
-请点击对应链接查阅文档，如有文本错误、内容过时、说明内容与实际效果不符的情况，欢迎提交issue。
+# MAA-Linux-RemoteControl (MAA-LRC) 项目文档中心
 
-**[交互协议说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/交互协议说明)**   
+欢迎查阅 MAA-Linux-RemoteControl（简称 MAA-LRC）的官方文档。  
+MAA-LRC 专注于为无图形界面的 Linux 终端、开发板及无头服务器提供稳定高效的 MAA 远程调度与执行能力。
 
-**[任务配置说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/任务配置说明)**  
+---
 
-**[通知消息说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/通知消息说明)**  
+## 快速导航索引
 
-**[运行过程说明](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/运行过程说明)**  
+- 📡 **[交互协议说明](交互协议说明)**  
+  了解客户端与服务端之间的 WebSocket 通信架构、请求时序、回执闭环与断线自动重连机制。
 
-**[常见问题与重要提醒](https://github.com/siuze/MAA-Linux-RemoteControl/wiki/常见问题与重要提醒)**  
+- 📋 **[任务配置说明](任务配置说明)**  
+  查阅完整的任务配置字段字典、官方/自定义任务类型定义、时段与逻辑条件（`weekday` / `hour` / `and` / `or` / `not`）语法与范例。
+
+- 🔔 **[通知消息说明](通知消息说明)**  
+  掌握客户端主动推送的 6 种通知消息结构（任务结果、配置启停、更新日志、即时回执、重要事件告警）与语义化状态码。
+
+- ⚙️ **[运行过程说明](运行过程说明)**  
+  深入探索主守护进程与双隔离沙箱子进程的架构模型、空闲 10 分钟优雅休眠机制与僵尸进程根除原理。
+
+- 💡 **[常见问题与重要提醒](常见问题与重要提醒)**  
+  查阅 MAA 内核自动更新原理、Android 11+ 无线调试动态端口扫描、以及 Linux 生产环境下的 systemd 服务化配置指南。
